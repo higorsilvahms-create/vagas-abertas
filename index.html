@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Vagas abertas</title>
+<meta name="claude:search" content="Página em branco com um único texto centralizado, 'Vagas abertas.', e um link logo abaixo para candidatura. Visual minimalista, fundo liso, funciona em modo claro e escuro. Também conhecida como página de vagas ou landing page de recrutamento.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --bg:#ffffff; --fg:#111111; --link:#2563eb;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#0f0f10; --fg:#f3f3f3; --link:#7aa7ff; }
+}
+:root[data-theme="dark"]{ --bg:#0f0f10; --fg:#f3f3f3; --link:#7aa7ff; }
+html,body{height:100%;margin:0}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center; padding:24px; box-sizing:border-box;
+}
+h1{font-size:clamp(2rem,6vw,3.5rem);font-weight:700;margin:0 0 16px}
+a{color:var(--link);font-size:1.125rem;text-decoration:underline}
+</style>
+</head>
+<body>
+  <h1>Vagas abertas.</h1>
+  <a href="#">Link abaixo</a>
+</body>
+</html>
